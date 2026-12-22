@@ -5,7 +5,7 @@
 
 [workspace]
 name = "medcoupling-feedstock"
-version = "2026.11.6"  # conda-smithy version used to generate this file
+version = "2026.12.21"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/medcoupling-feedstock"
 authors = ["@conda-forge/medcoupling"]
 channels = ["conda-forge"]
@@ -218,96 +218,186 @@ description = "Debug medcoupling-feedstock with variant linux_64_hdf52mpiopenmpi
 [feature.build.tasks."inspect-linux_64_hdf52mpiopenmpipython3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_hdf52mpiopenmpipython3.15.____cp315.yaml"
 description = "List contents of medcoupling-feedstock packages built for variant linux_64_hdf52mpiopenmpipython3.15.____cp315"
-[feature.build.tasks."build-win_64_hdf51.14.6python3.11.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf51.14.6python3.11.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf51.14.6python3.11.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.11.____cpython.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6python3.11.____cpython"
-[feature.build.tasks."build-win_64_hdf51.14.6python3.12.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf51.14.6python3.12.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf51.14.6python3.12.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.12.____cpython.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6python3.12.____cpython"
-[feature.build.tasks."build-win_64_hdf51.14.6python3.13.____cp313"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.13.____cp313.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6python3.13.____cp313 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf51.14.6python3.13.____cp313"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.13.____cp313.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6python3.13.____cp313 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf51.14.6python3.13.____cp313"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.13.____cp313.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6python3.13.____cp313"
-[feature.build.tasks."build-win_64_hdf51.14.6python3.14.____cp314"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.14.____cp314.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6python3.14.____cp314 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf51.14.6python3.14.____cp314"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.14.____cp314.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6python3.14.____cp314 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf51.14.6python3.14.____cp314"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.14.____cp314.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6python3.14.____cp314"
-[feature.build.tasks."build-win_64_hdf51.14.6python3.15.____cp315"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.15.____cp315.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6python3.15.____cp315 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf51.14.6python3.15.____cp315"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6python3.15.____cp315.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6python3.15.____cp315 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf51.14.6python3.15.____cp315"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6python3.15.____cp315.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6python3.15.____cp315"
-[feature.build.tasks."build-win_64_hdf52python3.11.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf52python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf52python3.11.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf52python3.11.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf52python3.11.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.11.____cpython.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52python3.11.____cpython"
-[feature.build.tasks."build-win_64_hdf52python3.12.____cpython"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf52python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf52python3.12.____cpython"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf52python3.12.____cpython directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf52python3.12.____cpython"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.12.____cpython.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52python3.12.____cpython"
-[feature.build.tasks."build-win_64_hdf52python3.13.____cp313"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.13.____cp313.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf52python3.13.____cp313 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf52python3.13.____cp313"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.13.____cp313.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf52python3.13.____cp313 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf52python3.13.____cp313"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.13.____cp313.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52python3.13.____cp313"
-[feature.build.tasks."build-win_64_hdf52python3.14.____cp314"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.14.____cp314.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf52python3.14.____cp314 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf52python3.14.____cp314"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.14.____cp314.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf52python3.14.____cp314 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf52python3.14.____cp314"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.14.____cp314.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52python3.14.____cp314"
-[feature.build.tasks."build-win_64_hdf52python3.15.____cp315"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52python3.15.____cp315.yaml --target-platform win-64"
-description = "Build medcoupling-feedstock with variant win_64_hdf52python3.15.____cp315 directly (without setup scripts)"
-[feature.build.tasks."debug-win_64_hdf52python3.15.____cp315"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52python3.15.____cp315.yaml --target-platform win-64"
-description = "Debug medcoupling-feedstock with variant win_64_hdf52python3.15.____cp315 directly (without setup scripts)"
-[feature.build.tasks."inspect-win_64_hdf52python3.15.____cp315"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52python3.15.____cp315.yaml"
-description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52python3.15.____cp315"
+[feature.build.tasks."build-win_64_hdf51.14.6mpiimpipython3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.11.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpiimpipython3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.11.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpiimpipython3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.11.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpiimpipython3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf51.14.6mpiimpipython3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.12.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpiimpipython3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.12.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpiimpipython3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.12.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpiimpipython3.12.____cpython"
+[feature.build.tasks."build-win_64_hdf51.14.6mpiimpipython3.13.____cp313"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.13.____cp313.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpiimpipython3.13.____cp313"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.13.____cp313.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpiimpipython3.13.____cp313"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.13.____cp313.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpiimpipython3.13.____cp313"
+[feature.build.tasks."build-win_64_hdf51.14.6mpiimpipython3.14.____cp314"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.14.____cp314.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpiimpipython3.14.____cp314"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.14.____cp314.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpiimpipython3.14.____cp314"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.14.____cp314.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpiimpipython3.14.____cp314"
+[feature.build.tasks."build-win_64_hdf51.14.6mpiimpipython3.15.____cp315"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.15.____cp315.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpiimpipython3.15.____cp315"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.15.____cp315.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpiimpipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpiimpipython3.15.____cp315"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpiimpipython3.15.____cp315.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpiimpipython3.15.____cp315"
+[feature.build.tasks."build-win_64_hdf51.14.6mpinompipython3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.11.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpinompipython3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.11.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpinompipython3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.11.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpinompipython3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf51.14.6mpinompipython3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.12.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpinompipython3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.12.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpinompipython3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.12.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpinompipython3.12.____cpython"
+[feature.build.tasks."build-win_64_hdf51.14.6mpinompipython3.13.____cp313"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.13.____cp313.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpinompipython3.13.____cp313"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.13.____cp313.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpinompipython3.13.____cp313"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.13.____cp313.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpinompipython3.13.____cp313"
+[feature.build.tasks."build-win_64_hdf51.14.6mpinompipython3.14.____cp314"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.14.____cp314.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpinompipython3.14.____cp314"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.14.____cp314.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpinompipython3.14.____cp314"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.14.____cp314.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpinompipython3.14.____cp314"
+[feature.build.tasks."build-win_64_hdf51.14.6mpinompipython3.15.____cp315"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.15.____cp315.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf51.14.6mpinompipython3.15.____cp315"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.15.____cp315.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf51.14.6mpinompipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf51.14.6mpinompipython3.15.____cp315"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf51.14.6mpinompipython3.15.____cp315.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf51.14.6mpinompipython3.15.____cp315"
+[feature.build.tasks."build-win_64_hdf52mpiimpipython3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.11.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpiimpipython3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.11.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpiimpipython3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpiimpipython3.11.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpiimpipython3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf52mpiimpipython3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.12.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpiimpipython3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.12.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpiimpipython3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpiimpipython3.12.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpiimpipython3.12.____cpython"
+[feature.build.tasks."build-win_64_hdf52mpiimpipython3.13.____cp313"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.13.____cp313.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpiimpipython3.13.____cp313"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.13.____cp313.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpiimpipython3.13.____cp313"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpiimpipython3.13.____cp313.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpiimpipython3.13.____cp313"
+[feature.build.tasks."build-win_64_hdf52mpiimpipython3.14.____cp314"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.14.____cp314.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpiimpipython3.14.____cp314"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.14.____cp314.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpiimpipython3.14.____cp314"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpiimpipython3.14.____cp314.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpiimpipython3.14.____cp314"
+[feature.build.tasks."build-win_64_hdf52mpiimpipython3.15.____cp315"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.15.____cp315.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpiimpipython3.15.____cp315"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpiimpipython3.15.____cp315.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpiimpipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpiimpipython3.15.____cp315"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpiimpipython3.15.____cp315.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpiimpipython3.15.____cp315"
+[feature.build.tasks."build-win_64_hdf52mpinompipython3.11.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.11.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpinompipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpinompipython3.11.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.11.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpinompipython3.11.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpinompipython3.11.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpinompipython3.11.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpinompipython3.11.____cpython"
+[feature.build.tasks."build-win_64_hdf52mpinompipython3.12.____cpython"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.12.____cpython.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpinompipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpinompipython3.12.____cpython"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.12.____cpython.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpinompipython3.12.____cpython directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpinompipython3.12.____cpython"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpinompipython3.12.____cpython.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpinompipython3.12.____cpython"
+[feature.build.tasks."build-win_64_hdf52mpinompipython3.13.____cp313"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.13.____cp313.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpinompipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpinompipython3.13.____cp313"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.13.____cp313.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpinompipython3.13.____cp313 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpinompipython3.13.____cp313"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpinompipython3.13.____cp313.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpinompipython3.13.____cp313"
+[feature.build.tasks."build-win_64_hdf52mpinompipython3.14.____cp314"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.14.____cp314.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpinompipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpinompipython3.14.____cp314"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.14.____cp314.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpinompipython3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpinompipython3.14.____cp314"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpinompipython3.14.____cp314.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpinompipython3.14.____cp314"
+[feature.build.tasks."build-win_64_hdf52mpinompipython3.15.____cp315"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.15.____cp315.yaml --target-platform win-64"
+description = "Build medcoupling-feedstock with variant win_64_hdf52mpinompipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."debug-win_64_hdf52mpinompipython3.15.____cp315"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/win_64_hdf52mpinompipython3.15.____cp315.yaml --target-platform win-64"
+description = "Debug medcoupling-feedstock with variant win_64_hdf52mpinompipython3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."inspect-win_64_hdf52mpinompipython3.15.____cp315"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/win_64_hdf52mpinompipython3.15.____cp315.yaml"
+description = "List contents of medcoupling-feedstock packages built for variant win_64_hdf52mpinompipython3.15.____cp315"
 
 [environments]
 build = ["build"]
