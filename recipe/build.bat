@@ -6,6 +6,14 @@
 for /f "usebackq delims=" %%i in (`%PYTHON% -c "import pathlib, sysconfig; print(pathlib.Path(sysconfig.get_path('include')).as_posix())"`) do set "PY_INCLUDE_DIR=%%i"
 if errorlevel 1 exit 1
 
+:: Windows MPI is Intel MPI. The ids are 64-bit in that variant, as in all the Linux ones.
+set "ON_MPI=OFF"
+set "IDS64=OFF"
+if "%mpi%"=="impi" (
+    set "ON_MPI=ON"
+    set "IDS64=ON"
+)
+
 cmake -B build -G "Ninja" . ^
     -Wno-dev ^
     -D CMAKE_BUILD_TYPE="Release" ^
@@ -15,12 +23,12 @@ cmake -B build -G "Ninja" . ^
     -D PYTHON_INCLUDE_DIR:PATH="%PY_INCLUDE_DIR%" ^
     -D CONFIGURATION_ROOT_DIR="%SRC_DIR%/deps/config" ^
     -D SALOME_CMAKE_DEBUG=ON ^
-    -D SALOME_USE_MPI=OFF ^
+    -D SALOME_USE_MPI=%ON_MPI% ^
     -D MEDCOUPLING_BUILD_STATIC=OFF ^
     -D MEDCOUPLING_BUILD_TESTS=OFF ^
     -D MEDCOUPLING_BUILD_DOC=OFF ^
-    -D MEDCOUPLING_USE_64BIT_IDS=OFF ^
-    -D MEDCOUPLING_USE_MPI=OFF ^
+    -D MEDCOUPLING_USE_64BIT_IDS=%IDS64% ^
+    -D MEDCOUPLING_USE_MPI=%ON_MPI% ^
     -D MEDCOUPLING_MEDLOADER_USE_XDR=OFF ^
     -D MEDCOUPLING_INSTALL_PYTHON=%SP_DIR% ^
     -D XDR_INCLUDE_DIRS="" ^
@@ -32,9 +40,11 @@ cmake -B build -G "Ninja" . ^
     -D MEDCOUPLING_PARTITIONER_PTSCOTCH=OFF ^
     %CMAKE_ARGS%
 
-if errorlevel 1 exit 1
+:: "neq 0", because "if errorlevel 1" misses negative exit codes, such as the -1 of a
+:: failed link through cmake -E vs_link_dll
+if %ERRORLEVEL% neq 0 exit 1
 cmake --build build --target install
-if errorlevel 1 exit 1
+if %ERRORLEVEL% neq 0 exit 1
 
 :: Move dll files from %PREFIX%/Library/Lib to %PREFIX%/Library/Bin
 :: This is needed for the python bindings to work

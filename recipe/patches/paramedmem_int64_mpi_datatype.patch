@@ -1,0 +1,59 @@
+diff --git a/src/MEDPartitioner/MEDPARTITIONER_ParaDomainSelector.cxx b/src/MEDPartitioner/MEDPARTITIONER_ParaDomainSelector.cxx
+index d00109d..38b4017 100644
+--- a/src/MEDPartitioner/MEDPARTITIONER_ParaDomainSelector.cxx
++++ b/src/MEDPartitioner/MEDPARTITIONER_ParaDomainSelector.cxx
+@@ -36,7 +36,7 @@
+ #ifndef MEDCOUPLING_USE_64BIT_IDS
+ #define MPI_ID_TYPE MPI_INT
+ #else
+-#define MPI_ID_TYPE MPI_LONG
++#define MPI_ID_TYPE MPI_INT64_T
+ #endif
+ 
+ #endif
+diff --git a/src/MEDPartitioner/MEDPARTITIONER_UtilsPara.cxx b/src/MEDPartitioner/MEDPARTITIONER_UtilsPara.cxx
+index 195b968..ab33242 100644
+--- a/src/MEDPartitioner/MEDPARTITIONER_UtilsPara.cxx
++++ b/src/MEDPartitioner/MEDPARTITIONER_UtilsPara.cxx
+@@ -43,7 +43,7 @@
+ #ifndef MEDCOUPLING_USE_64BIT_IDS
+ #define MPI_ID_TYPE MPI_INT
+ #else
+-#define MPI_ID_TYPE MPI_LONG
++#define MPI_ID_TYPE MPI_INT64_T
+ #endif
+ 
+ #endif
+@@ -193,7 +193,7 @@ MEDPARTITIONER::SendIntVec(const std::vector<mcIdType> &vec, const int target)
+     if (MyGlobals::_Verbose > 1000)
+         std::cout << "proc " << MyGlobals::_Rank << " : --> SendIntVec " << size << std::endl;
+ #ifdef HAVE_MPI
+-    MPI_Send(&size, 1, MPI_ID_TYPE, target, tag, MPI_COMM_WORLD);
++    MPI_Send(&size, 1, MPI_INT, target, tag, MPI_COMM_WORLD);
+     MPI_Send(const_cast<mcIdType *>(&vec[0]), size, MPI_ID_TYPE, target, tag + 100, MPI_COMM_WORLD);
+ #endif
+ }
+diff --git a/src/ParaMEDMEM/CommInterface.cxx b/src/ParaMEDMEM/CommInterface.cxx
+index df81971..2c61760 100644
+--- a/src/ParaMEDMEM/CommInterface.cxx
++++ b/src/ParaMEDMEM/CommInterface.cxx
+@@ -25,7 +25,7 @@ MPI_Datatype ParaTraits<double>::MPIDataType = MPI_DOUBLE;
+ 
+ MPI_Datatype ParaTraits<Int32>::MPIDataType = MPI_INT;
+ 
+-MPI_Datatype ParaTraits<Int64>::MPIDataType = MPI_LONG;
++MPI_Datatype ParaTraits<Int64>::MPIDataType = MPI_INT64_T;
+ 
+ void
+ CommInterface::gatherArrays(
+diff --git a/src/ParaMEDMEM/ParaIdType.hxx b/src/ParaMEDMEM/ParaIdType.hxx
+index 2a9c0dd..ba6cf73 100644
+--- a/src/ParaMEDMEM/ParaIdType.hxx
++++ b/src/ParaMEDMEM/ParaIdType.hxx
+@@ -26,5 +26,5 @@
+ #ifndef MEDCOUPLING_USE_64BIT_IDS
+ #define MPI_ID_TYPE MPI_INT
+ #else
+-#define MPI_ID_TYPE MPI_LONG
++#define MPI_ID_TYPE MPI_INT64_T
+ #endif

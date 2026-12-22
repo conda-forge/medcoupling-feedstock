@@ -1,6 +1,7 @@
 mpi:
   - nompi
   - openmpi  # [not win]
+  - impi  # [win]
 
 openmpi:
   - 5
